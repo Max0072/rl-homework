@@ -1,0 +1,8 @@
+.venv/
+.idea/
+__pycache__/
+__marimo__/
+.ipynb_checkpoints/
+.DS_Store
+source/.code/
+.task.ipynb
